@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <title>OFFICE CREA</title>
+  <meta name="description" content="OFFICE CREAは、オフィスデザインと内装施工を専門とする会社です。働く人の動線やコミュニケーションを設計し、企業の成長を支えるパートナーです。" />
+  <!-- ビューポート設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- width=device-width,  ← 表示幅をデバイスの画面幅に合わせる
+initial-scale=1"     ← 最初のズーム倍率を1倍（等倍）にする -->
+
+  <!-- リセットCSS -->
+  <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+
+  <!-- Google Fontsからフォントを読み込む -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP&family=Inter&display=swap" rel="stylesheet" />
+
+  <!-- スタイルシートの読み込み -->
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="logo">
+      <div class="logo-mark"><img src="img/logo.png" alt="OFFICE CREAロゴ" /></div>
+      <div class="logo-text">OFFICE&nbsp;&nbsp;CREA</div>
+    </div>
+    <nav class="navbar">
+      <a href="#about">ABOUT</a>
+      <a href="#service">SERVICE</a>
+      <a href="#works">WORKS</a>
+      <a href="#company">COMPANY</a>
+    </nav>
+  </header>
+
+  <!-- ========== ヒーローエリア ========== -->
+  <section class="hero">
+    <p class="hero-text">はたらくを、デザインする。</p>
+  </section>
+
+  <!-- ========== ABOUTセクション ========== -->
+  <section id="about" class="section section-beige">
+
+    <!-- セクション見出し -->
+    <div class="section-heading">
+      <h2>ABOUT</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <!-- コンテンツ：画像＋テキスト -->
+    <div class="about-content">
+      <img class="about-image" src="img/about.jpg" alt="オフィスイメージ" />
+      <div class="about-text">
+        <p class="about-title">空間が、ビジネスを加速させる。</p>
+        <p class="about-body">
+          私たちは、ただの内装業者ではありません。<br />
+          働く人の動線やコミュニケーションを設計し、<br />
+          企業の成長を支えるパートナーです。
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========== SERVICEセクション ========== -->
+  <section id="service" class="section section-white">
+
+    <!-- セクション見出し -->
+    <div class="section-heading">
+      <h2>SERVICE</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <!-- サービス一覧 -->
+    <div class="service-list">
+
+      <!-- サービス1 -->
+      <div class="service-item">
+        <div class="service-label">
+          <p class="service-name-en">Office Design</p>
+          <p class="service-name-ja">オフィスデザイン</p>
+        </div>
+        <img src="img/service_01.jpg" alt="オフィスデザイン" />
+      </div>
+
+      <!-- サービス2 -->
+      <div class="service-item">
+        <div class="service-label">
+          <p class="service-name-en">Renovation</p>
+          <p class="service-name-ja">内装施工</p>
+        </div>
+        <img src="img/service_02.jpg" alt="内装施工" />
+      </div>
+
+      <!-- サービス3 -->
+      <div class="service-item">
+        <div class="service-label">
+          <p class="service-name-en">Consulting</p>
+          <p class="service-name-ja">移転・コストコンサルティング</p>
+        </div>
+        <img src="img/service_03.jpg" alt="コンサルティング" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== WORKSセクション ========== -->
+  <section id="works" class="section section-beige">
+
+    <!-- セクション見出し -->
+    <div class="section-heading">
+      <h2>WORKS</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <!-- 作品一覧 -->
+    <div class="works-list">
+      <img src="img/works_01.jpg" alt="施工事例1" />
+      <img src="img/works_02.jpg" alt="施工事例2" />
+      <img src="img/works_03.jpg" alt="施工事例3" />
+    </div>
+
+  </section>
+
+  <!-- ========== COMPANYセクション ========== -->
+  <section id="company" class="section section-white">
+
+    <!-- セクション見出し -->
+    <div class="section-heading">
+      <h2>COMPANY</h2>
+      <div class="heading-line"></div>
+    </div>
+
+    <!-- 会社情報テーブル -->
+    <div class="company-table">
+
+      <div class="company-row">
+        <p class="company-label">会社名</p>
+        <p class="company-value">株式会社オフィス・クレア</p>
+      </div>
+
+      <div class="company-row">
+        <p class="company-label">設立</p>
+        <p class="company-value">2010年4月1日</p>
+      </div>
+
+      <div class="company-row">
+        <p class="company-label">所在地</p>
+        <p class="company-value">東京都千代田区神田 ◯-◯-◯</p>
+      </div>
+
+      <div class="company-row">
+        <p class="company-label">事業内容</p>
+        <p class="company-value">オフィスデザイン、内装施工、家具販売</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <p class="footer-logo">OFFICE CREA</p>
+    <p class="footer-copy">© 2026 OFFICE CREA</p>
+  </footer>
+
+</body>
+
+</html>

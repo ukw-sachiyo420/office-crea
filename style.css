@@ -1,0 +1,271 @@
+/* ============================================================
+   共通設定
+   ============================================================ */
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+  /* リンクの下線を消す */
+  color: inherit;
+  /* 親要素の文字色を引き継ぐ */
+}
+
+img {
+  display: block;
+  /* 画像の下に余白ができないようにする */
+  max-width: 100%;
+}
+
+/* ============================================================
+   ヘッダー
+   ============================================================ */
+.header {
+  width: 1200px;
+  margin: 0 auto;
+  /* 左右中央寄せ */
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* ロゴと nav を左右に振り分ける */
+}
+
+/* ロゴ */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-mark {
+  width: 23px;
+  height: 31px;
+}
+
+.logo-text {
+  font-size: 20px;
+}
+
+/* ナビゲーション */
+.navbar {
+  display: flex;
+  gap: 50px;
+}
+
+.navbar a {
+  font-size: 12px;
+}
+
+/* ============================================================
+   ヒーローエリア
+   ============================================================ */
+.hero {
+  width: 100%;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  font-size: 40px;
+  color: #ffffff;
+}
+
+/* ============================================================
+   セクション共通
+   ============================================================ */
+
+/* section-beige：ベージュ背景のセクション */
+.section-beige {
+  background-color: rgba(204, 177, 142, 0.1);
+  /* #ccb18e を薄くした色 */
+}
+
+/* section-white：白背景のセクション */
+.section-white {
+  background-color: #ffffff;
+}
+
+/* 各セクションの内側の余白 */
+.section {
+  padding: 100px 0;
+}
+
+/* ============================================================
+   セクション見出し（ABOUT / SERVICE / WORKS / COMPANY）
+   ============================================================ */
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 60px;
+}
+
+.section-heading h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+/* 見出し下のゴールドライン */
+.heading-line {
+  width: 40px;
+  height: 2px;
+  background-color: #ccb18e;
+}
+
+/* ============================================================
+   ABOUTセクション
+   ============================================================ */
+.about-content {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.about-image {
+  width: 680px;
+  height: 500px;
+  object-fit: cover;
+  /* 比率を保ちつつ枠にぴったり収める */
+  flex-shrink: 0;
+  /* 縮まないよう固定 */
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 10px;
+}
+
+.about-title {
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+.about-body {
+  font-size: 18px;
+  line-height: 2;
+}
+
+/* ============================================================
+   SERVICEセクション
+   ============================================================ */
+.service-list {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.service-item {
+  display: flex;
+}
+
+/* サービス名ラベル（左側の帯） */
+.service-label {
+  width: 400px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: rgba(204, 177, 142, 0.1);
+}
+
+.service-name-en {
+  font-size: 24px;
+}
+
+.service-name-ja {
+  font-size: 16px;
+}
+
+/* サービス画像（右側） */
+.service-item img {
+  flex: 1;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ============================================================
+   WORKSセクション
+   ============================================================ */
+.works-list {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+}
+
+.works-list img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+}
+
+/* ============================================================
+   COMPANYセクション
+   ============================================================ */
+.company-table {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.company-row {
+  display: flex;
+  gap: 40px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eeeeee;
+  /* 行の下線 */
+}
+
+.company-label {
+  width: 200px;
+  font-size: 18px;
+  line-height: 1.5;
+  flex-shrink: 0;
+}
+
+.company-value {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   フッター
+   ============================================================ */
+.footer {
+  width: 100%;
+  height: 100px;
+  background-color: #999999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 120px;
+  /* 左右の内側の余白 */
+}
+
+.footer-logo {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.footer-copy {
+  font-size: 16px;
+  color: #ffffff;
+}
